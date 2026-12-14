@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIENDA FORD RAPTOR</title>
+    <link rel="icon" href="imagenes/logito.jpg">
+    <link rel="stylesheet" href="estilos.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="[STRIPPED 71 bytes]" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+   </head>
+    <body>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+         <div class="container-fluid">
+            <a class="navbar-brand" href="index.html"><img src="imagenes/logito.jpg" width="50" alt="logo"> Ford Raptor</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                </ul>
+                <form class="d-flex" role="search"><input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/><button class="btn btn-outline-success" type="submit">Search</button></form>
+            </div>
+           </div>
+          </nav>
+
+           <main class="container mt-4">
+          <h1 class="text-center text-uppercase">TIENDA</h1>
+           <p class="lead text-center">Elige tu modelo y cotiza hoy</p>
+
+             <ul class="nav nav-tabs" id="tiendaTab" role="tablist">
+            <li class="nav-item" role="presentation"><button class="nav-link active" id="modelos-tab" data-bs-toggle="tab" data-bs-target="#modelos" type="button" role="tab">Modelos</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" id="accesorios-tab" data-bs-toggle="tab" data-bs-target="#accesorios" type="button" role="tab">Accesorios</button></li>
+            </ul>
+
+             <div class="tab-content mt-3" id="tiendaTabContent">
+            <div class="tab-pane fade show active" id="modelos" role="tabpanel">
+                <div class="row g-3">
+                    <div class="col-lg-4 col-md-6 col-12"><div class="card h-100"><img src="imagenes/150raptor.jpg" class="card-img-top" alt="F150"><div class="card-body text-center"><h5 class="card-title">F 150 RAPTOR</h5><p class="card-text">V8, suspension Fox, 4x4.</p><p><span class="badge bg-success" data-bs-toggle="tooltip" data-bs-placement="top" title="Precio referencial en Lima">Desde $ 85,000</span></p><button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalF150">Ver ficha</button> <button class="btn btn-outline-secondary" data-bs-toggle="popover" data-bs-title="F 150 Raptor" data-bs-content="Entrega en 15 dias, incluye garantia de 3 anos.">Info</button></div></div></div>
+                    <div class="col-lg-4 col-md-6 col-12"><div class="card h-100"><img src="imagenes/RANGERRAPTOR.jpg" class="card-img-top" alt="Ranger"><div class="card-body text-center"><h5 class="card-title">RANGER RAPTOR</h5><p class="card-text">Agil, chasis reforzado, ideal para trocha.</p><p><span class="badge bg-success" data-bs-toggle="tooltip" data-bs-placement="top" title="Precio referencial en Lima">Desde $ 62,000</span></p><button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalRanger">Ver ficha</button> <button class="btn btn-outline-secondary" data-bs-toggle="popover" data-bs-title="Ranger Raptor" data-bs-content="El mas vendido, colores disponibles.">Info</button></div></div></div>
+                    <div class="col-lg-4 col-md-6 col-12"><div class="card h-100"><img src="imagenes/raptoroja.jpg" class="card-img-top" alt="Raptor R"><div class="card-body text-center"><h5 class="card-title">RAPTOR R</h5><p class="card-text">V8 supercharged, edicion especial.</p><p><span class="badge bg-success" data-bs-toggle="tooltip" data-bs-placement="top" title="Precio referencial en Lima">Desde $ 110,000</span></p><button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalR">Ver ficha</button> <button class="btn btn-outline-secondary" data-bs-toggle="popover" data-bs-title="Raptor R" data-bs-content="Stock limitado, reserva con $ 1,000.">Info</button></div></div></div>
+                   </div>
+                </div>
+                 <div class="tab-pane fade" id="accesorios" role="tabpanel">
+                <div class="row g-3">
+                    <div class="col-lg-4 col-md-6 col-12"><div class="card h-100"><img src="imagenes/raptor.jpg" class="card-img-top" alt="accesorio"><div class="card-body text-center"><h5 class="card-title">Barra LED Off Road</h5><p class="card-text">Iluminacion para ruta nocturna.</p><button class="btn btn-success" data-bs-toggle="tooltip" title="Incluye instalacion">Comprar</button></div></div></div>
+                    <div class="col-lg-4 col-md-6 col-12"><div class="card h-100"><img src="imagenes/img1.jpg" class="card-img-top" alt="accesorio"><div class="card-body text-center"><h5 class="card-title">Llantas All Terrain</h5><p class="card-text">Agarre en barro, arena y trocha.</p><button class="btn btn-success" data-bs-toggle="tooltip" title="Juego de 4 unidades">Comprar</button></div></div></div>
+                    <div class="col-lg-4 col-md-6 col-12"><div class="card h-100"><img src="imagenes/img2.jpg" class="card-img-top" alt="accesorio"><div class="card-body text-center"><h5 class="card-title">Suspension Fox Kit</h5><p class="card-text">Mejora tu amortiguacion original.</p><button class="btn btn-success" data-bs-toggle="tooltip" title="Instalacion en tienda">Comprar</button></div></div></div>
+                    </div>
+                  </div>
+                </div>
+              </main>
+
+            <div class="modal fade" id="modalF150" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">F 150 RAPTOR - Ficha</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><img src="imagenes/150raptor.jpg" class="img-fluid rounded mb-2"><p>Motor V8, 4x4, suspension Fox, pantalla 12 pulgadas, asientos de cuero.</p></div><div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button><a href="contacto.html" class="btn btn-primary">Cotizar</a></div></div></div></div>
+           <div class="modal fade" id="modalRanger" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">RANGER RAPTOR - Ficha</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><img src="imagenes/RANGERRAPTOR.jpg" class="img-fluid rounded mb-2"><p>Motor biturbo, modos de manejo, chasis reforzado, ideal para ciudad y trocha.</p></div><div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button><a href="contacto.html" class="btn btn-primary">Cotizar</a></div></div></div></div>
+          <div class="modal fade" id="modalR" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">RAPTOR R - Ficha</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><img src="imagenes/raptoroja.jpg" class="img-fluid rounded mb-2"><p>V8 supercharged, 700 HP, amortiguacion de competencia, edicion limitada.</p></div><div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button><a href="contacto.html" class="btn btn-primary">Cotizar</a></div></div></div></div>
+
+         <footer class="bg-dark text-white p-2 mt-4"><div class="container"><p class="text-center mb-0 small">Ford Raptor Todos los derechos reservados</p></div></footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="[STRIPPED 71 bytes]" crossorigin="anonymous"></script>
+         <script>const tooltipTriggerList=document.querySelectorAll('[data-bs-toggle="tooltip"]');[...tooltipTriggerList].map(e=>new bootstrap.Tooltip(e));const popoverTriggerList=document.querySelectorAll('[data-bs-toggle="popover"]');[...popoverTriggerList].map(e=>new bootstrap.Popover(e));</script>
+     </body>
+      </html>
